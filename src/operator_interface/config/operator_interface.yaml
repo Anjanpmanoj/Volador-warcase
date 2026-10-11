@@ -1,0 +1,10 @@
+/operator_interface_node:
+  ros__parameters:
+
+    display_refresh_rate: 10.0
+
+    selection_timeout: 5.0
+
+    history_display_length: 50
+
+    event_log_length: 200

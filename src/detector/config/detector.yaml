@@ -1,0 +1,19 @@
+detector_node:
+  ros__parameters:
+    use_sim_time: true
+    model_path: "/home/adhithyan/tank_ai_ws/models/armored_vehicle_v2_best.onnx"
+    confidence_threshold: 0.25
+    iou_threshold: 0.45
+    use_gpu: false
+    publish_debug: true
+    input_width: 640
+    input_height: 640
+    image_topic: "/camera"
+    qos_reliability: "best_effort"
+    qos_durability: "volatile"
+    qos_depth: 1
+
+camera_node:
+  ros__parameters:
+    use_sim_time: true
+    fps: 30.0

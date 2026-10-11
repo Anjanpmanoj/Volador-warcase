@@ -1,0 +1,100 @@
+{
+  "configById": {
+    "CameraPanel!1": {
+      "cameraState": {
+        "distance": 20,
+        "pitch": 30,
+        "yaw": 45,
+        "target": [0, 0, 0]
+      },
+      "publishMarkers": true,
+      "topic": "/detector/annotated_image"
+    },
+    "3DPanel!2": {
+      "cameraState": {
+        "perspective": true,
+        "distance": 35,
+        "phi": 60,
+        "theta": 45,
+        "target": [0, 0, 0]
+      },
+      "followMode": "follow",
+      "followTfFrame": "base_link",
+      "scene": {
+        "transforms": {
+          "showLabels": true,
+          "axisScale": 1.0
+        }
+      },
+      "transforms": {
+        "world": {
+          "visible": true
+        },
+        "base_link": {
+          "visible": true
+        }
+      },
+      "topics": {
+        "/debug/markers": {
+          "visible": true
+        },
+        "/debug/navigation_path": {
+          "visible": true,
+          "color": "#00d2ff"
+        },
+        "/debug/search_path": {
+          "visible": true,
+          "color": "#ffc800"
+        }
+      },
+      "layers": {
+        "grid": {
+          "visible": true,
+          "size": 100,
+          "divisions": 100,
+          "color": "#404040"
+        }
+      }
+    },
+    "MarkdownPanel!3": {
+      "markdown": "# 🛰️ MISSION STATE\n\n| State Metric | Current Value |\n| :--- | :--- |\n| **Current State** | **${/mission/state.current_state}** |\n| **Previous State** | ${/mission/state.previous_state} |\n| **Interface Version** | ${/mission/state.interface_version} |\n\n*(0 = PATROL, 3 = FOLLOW, 5 = SEARCH, 6 = REACQUIRE, 7 = RETURN_TO_PATROL)*\n\n# 🔍 SEARCH STATUS\n\n| Parameter | Value |\n| :--- | :--- |\n| **Target Lost ID** | ${/control/search_command.lost_target_id} |\n| **Search Radius** | ${/control/search_command.search_radius} m |\n| **Last Waypoint** | X: ${/control/search_command.last_known_position.x}, Y: ${/control/search_command.last_known_position.y} |\n| **Timeout** | ${/control/search_command.timeout_seconds} s |\n\n# 🎯 FOLLOW STATUS\n\n| Metric | Value |\n| :--- | :--- |\n| **Follow Linear Cmd** | X: ${/control/follow_command.linear_x}, Y: ${/control/follow_command.linear_x} |\n| **Follow Yaw Rate** | ${/control/follow_command.angular_yaw} rad/s |\n"
+    },
+    "MarkdownPanel!4": {
+      "markdown": "# 🚁 PX4 & TELEMETRY STATUS\n\n| Metric | Value |\n| :--- | :--- |\n| **Armed State** | ${/telemetry/state.vehicle_mode} |\n| **Heading** | ${/telemetry/state.heading} rad |\n| **Altitude** | ${/telemetry/state.altitude} m |\n| **Battery Percentage** | **${/telemetry/state.battery_percentage}** |\n| **Coordinates** | X: ${/telemetry/state.position.x}, Y: ${/telemetry/state.position.y}, Z: ${/telemetry/state.position.z} |\n\n# 🩺 DETECTOR HEALTH\n\n| Metric | Value |\n| :--- | :--- |\n| **FPS** | ${/health/detector.fps} Hz |\n| **Latency** | ${/health/detector.latency_ms} ms |\n| **CPU Usage** | ${/health/detector.cpu_usage} % |\n| **Error Count** | ${/health/detector.error_count} |\n| **Camera Active** | ${/health/detector.alive} |\n"
+    },
+    "LogPanel!5": {
+      "searchTerms": [],
+      "minLogLevel": 1,
+      "topic": "/system/log"
+    },
+    "DiagnosticsPanel!6": {
+      "topic": "/diagnostics"
+    }
+  },
+  "layout": {
+    "direction": "row",
+    "first": {
+      "direction": "column",
+      "first": "CameraPanel!1",
+      "second": "3DPanel!2",
+      "splitPercentage": 40
+    },
+    "second": {
+      "direction": "row",
+      "first": {
+        "direction": "column",
+        "first": "MarkdownPanel!3",
+        "second": "MarkdownPanel!4",
+        "splitPercentage": 50
+      },
+      "second": {
+        "direction": "column",
+        "first": "DiagnosticsPanel!6",
+        "second": "LogPanel!5",
+        "splitPercentage": 50
+      },
+      "splitPercentage": 40
+    },
+    "splitPercentage": 50
+  }
+}

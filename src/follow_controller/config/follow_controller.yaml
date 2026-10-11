@@ -1,0 +1,71 @@
+follow_controller_node:
+  ros__parameters:
+    use_sim_time: true
+
+    # PD velocity controller gains applied to geometric error (metres → m/s)
+    # kp=0.35 with a typical standoff error of ~5m → ~1.75 m/s command (physically reasonable)
+    kp: 0.35        # was 0.8  — prevent large velocity surges on initial acquisition
+    ki: 0.0
+    kd: 0.08        # was 0.15
+    max_velocity: 5.0
+    max_yaw_rate: 0.40  # was 0.35 — slightly snappier centering
+
+    # Observation geometry
+    # Horizontal stand-off distance to the target (metres)
+    desired_standoff_distance: 15.0
+    # Depression angle from horizontal toward the target (degrees)
+    # 30° → altitude above target = standoff * tan(30°) ≈ 8.66 m at 15 m standoff
+    desired_view_angle_deg: 30.0
+
+    # Target-relative side offset angle for observation (degrees)
+    # 0° = behind target, 90° = right side, 180° = front, 270°/-90° = left side
+    side_offset_angle_deg: 0.0
+
+    # Image-space yaw centering controller
+    kp_yaw_image: 0.005
+    yaw_deadband_outer: 25.0   # pixels — was 30.0
+    yaw_deadband_inner: 10.0   # pixels — was 15.0
+    yaw_smooth_factor: 0.20    # was 0.15
+
+    # Image-space lateral/vertical controllers (legacy, may be unused)
+    kp_vy_image: 0.005
+    kp_vz_image: 0.005
+    deadband_x: 25.0
+    deadband_y: 25.0
+
+    # Command output smoothing
+    # 0.35 admits 35% of new command per cycle → time-constant ≈ 1.7 cycles at 10 Hz (was 0.15 → 5.7 cycles lag)
+    vel_smooth_factor: 0.35   # was 0.15
+
+    # New runtime parameters
+    stand_off_distance: 15.0
+    desired_target_size: 0.12
+    max_acceleration: 2.0
+    image_deadband: 20.0
+    yaw_gain: 0.005
+    altitude_gain: 0.005
+    smoothing_factor: 0.20
+
+    # Target State Estimator (TSE) — 2nd-layer EWMA on top of tracker KF output
+    # The tracker KF already smooths the world position. Raise alphas so TSE is
+    # nearly transparent (fast follower) rather than adding additional lag.
+    target_pos_alpha: 0.40     # was 0.25  — faster adaptation to KF-filtered tracker
+    target_vel_alpha: 0.30     # was 0.20
+    # KF already suppresses jitter — small deadband prevents drift suppression of real motion
+    pos_jitter_deadband: 0.05  # was 0.15 (metres)
+    pixel_jitter_deadband: 3.0 # was 5.0 (pixels)
+
+    # Trajectory Generator — 2nd-order critically-damped setpoint dynamics
+    # wn=3.0 → settling time ≈ 4/(ζ·wn) = 1.33s  (was wn=2.0 → 2.0s)
+    trajectory_wn: 3.0         # was 2.0
+    trajectory_zeta: 1.0       # critically damped — keep
+
+    # Follow mode
+    follow_mode: "follow"   # "follow" | "approach"
+    approach_speed: 2.0
+    approach_threshold: 1.5
+
+    # Recovery behaviour
+    recovery_timeout: 8.0  # was 5.0 — give more time before hover-hold
+    max_consecutive_misses_before_recovery: 15  # was 10
+    target_acquisition_grace_period: 2.0        # was 1.5

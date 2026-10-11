@@ -1,0 +1,20 @@
+std_msgs/Header header
+uint32 interface_version
+
+uint32 target_id
+string class_name
+
+geometry_msgs/Point predicted_position
+geometry_msgs/Point measured_position
+geometry_msgs/Vector3 innovation
+geometry_msgs/Point world_position_estimate
+geometry_msgs/Vector3 velocity_estimate
+
+float32 tracker_confidence
+
+geometry_msgs/Vector3 camera_linear_velocity
+geometry_msgs/Vector3 camera_angular_velocity
+
+uint32 consecutive_misses
+bool has_measurement
+float32 mahalanobis_distance

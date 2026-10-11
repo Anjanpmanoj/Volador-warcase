@@ -1,0 +1,30 @@
+px4_interface_node:
+  ros__parameters:
+    use_sim_time: true
+    # Rate at which telemetry (/telemetry/state) is published (Hz)
+    publish_rate: 20.0
+
+    # Rate at which setpoint velocity is published to MAVROS (Hz, bridge mode only)
+    command_rate: 20.0
+
+    # Maximum allowed total velocity magnitude (m/s)
+    max_velocity: 5.0
+
+    # Maximum allowed yaw rate (rad/s)
+    max_yaw_rate: 1.0
+
+    # Altitude floor – commands trying to descend below this are clamped (m)
+    minimum_altitude: 2.0
+
+    # Altitude ceiling – commands trying to ascend above this are clamped (m)
+    maximum_altitude: 25.0
+
+    # Maximum acceptable command age before rejection (s)
+    command_timeout: 0.5
+
+    # Seconds without a MAVROS heartbeat before connection is considered lost
+    heartbeat_timeout: 1.5
+
+    # true  → mock simulation mode (no MAVROS required)
+    # false → bridge mode (publishes to /mavros/setpoint_velocity/cmd_vel_unstamped)
+    use_mock: true

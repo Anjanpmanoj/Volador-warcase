@@ -1,0 +1,23 @@
+
+# Large model files
+models/*.pt
+models/*.onnx
+# ROS2
+build/
+install/
+log/
+
+# Models
+models/*.pt
+models/*.onnx
+
+# VS Code
+.vscode/
+
+# Python
+__pycache__/
+*.pycmodels/*.pt
+models/*.onnx
+log/
+build/
+install/

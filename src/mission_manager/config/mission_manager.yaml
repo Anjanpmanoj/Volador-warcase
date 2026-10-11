@@ -1,0 +1,12 @@
+mission_manager:
+  ros__parameters:
+    use_sim_time: true
+    publish_rate: 5.0
+    search_timeout: 20.0
+    minimum_confidence: 0.35
+    max_target_age: 3.0
+    enable_auto_selection: false  # HITL mode: operator must select target
+    search_radius: 20.0
+    desired_follow_distance: 15.0
+    track_lost_timeout: 5.0
+    validation_follow_mode: true

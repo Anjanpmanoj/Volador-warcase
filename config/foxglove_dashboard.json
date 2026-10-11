@@ -1,0 +1,94 @@
+{
+  "layout": {
+    "direction": "row",
+    "first": {
+      "direction": "column",
+      "first": "3D!3d_panel",
+      "second": {
+        "direction": "row",
+        "first": "ImageView!camera_raw",
+        "second": "ImageView!camera_annotated",
+        "splitPercentage": 50
+      },
+      "splitPercentage": 60
+    },
+    "second": {
+      "direction": "column",
+      "first": {
+        "direction": "column",
+        "first": "RawMessages!telemetry_panel",
+        "second": "RawMessages!mission_panel",
+        "splitPercentage": 50
+      },
+      "second": "Plot!battery_panel",
+      "splitPercentage": 70
+    },
+    "splitPercentage": 70
+  },
+  "config": {
+    "panels": {
+      "3d_panel": {
+        "cameraState": {
+          "perspective": true,
+          "distance": 35,
+          "phi": 55,
+          "theta": -45,
+          "target": [0, 0, 0],
+          "targetOffset": [0, 0, 0],
+          "targetOrientation": [0, 0, 0, 1]
+        },
+        "followMode": "follow",
+        "followTfFrame": "base_link",
+        "scene": {
+          "transforms": {
+            "showNames": true,
+            "axisScale": 1.0
+          }
+        },
+        "topics": {
+          "/tf": {
+            "visible": true
+          },
+          "/debug/markers": {
+            "visible": true
+          },
+          "/debug/navigation_path": {
+            "visible": true
+          },
+          "/debug/search_path": {
+            "visible": true
+          }
+        }
+      },
+      "camera_raw": {
+        "imageMode": "raw",
+        "topicPath": "/camera/image"
+      },
+      "camera_annotated": {
+        "imageMode": "raw",
+        "topicPath": "/detector/annotated_image"
+      },
+      "telemetry_panel": {
+        "topicPath": "/telemetry/state",
+        "diffEnabled": false
+      },
+      "mission_panel": {
+        "topicPath": "/mission/state",
+        "diffEnabled": false
+      },
+      "battery_panel": {
+        "title": "Battery Level & Connection",
+        "paths": [
+          {
+            "value": "/telemetry/state.battery_percentage",
+            "label": "Battery Percentage",
+            "color": "#00ffcc"
+          }
+        ],
+        "minY": 0.0,
+        "maxY": 1.0,
+        "showLegend": true
+      }
+    }
+  }
+}

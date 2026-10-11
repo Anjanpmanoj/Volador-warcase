@@ -1,0 +1,10 @@
+uint32 target_id
+geometry_msgs/Point last_known_position
+float32 radius
+---
+bool success
+bool target_reacquired
+---
+float32 elapsed_time
+float32 area_covered
+bool target_found

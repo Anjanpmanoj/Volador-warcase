@@ -1,0 +1,11 @@
+target_database_node:
+  ros__parameters:
+    use_sim_time: true
+
+    max_history_length: 100
+
+    track_timeout: 10.0
+
+    confidence_decay: 0.95
+
+    cleanup_rate: 10.0

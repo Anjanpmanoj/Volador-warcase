@@ -1,0 +1,11 @@
+TANK = 0
+
+APC = 1
+
+IFV = 2
+
+TRUCK = 3
+
+ARTILLERY = 4
+
+DESTROYED_VEHICLE = 5

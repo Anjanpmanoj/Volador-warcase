@@ -1,0 +1,24 @@
+navigation_controller_node:
+  ros__parameters:
+    use_sim_time: true
+    publish_rate: 20.0         # Control loop publishing rate in Hz
+    follow_distance: 28.0      # Distance threshold (m) to transition from APPROACH to FOLLOW
+    max_velocity: 5.0          # Max linear velocity magnitude in m/s
+    max_yaw_rate: 0.40         # Max yaw rate in rad/s
+    search_yaw_rate: 0.2       # Yaw scan rate (rad/s) in SEARCH state
+    follow_gain: 0.5           # Proportional centering gain
+    yaw_gain: 0.5              # Proportional yaw centering gain
+    hover_altitude: 10.0       # Hover altitude for SEARCH/APPROACH/FOLLOW states (m)
+    center_threshold: 15.0     # Target centering threshold in pixels
+    kp_yaw_image: 0.002        # Proportional gain for image-based yaw control
+    validation_follow_mode: true
+
+    # Standoff and Safety Boundaries (ISSUE 3 & 4)
+    desired_follow_distance: 15.0  # Normal tracking objective
+    minimum_distance: 10.0         # Hard safety boundary (hard retreat if distance <= minimum_distance)
+    maximum_distance: 30.0         # Maximum tracking range
+    max_forward_speed: 5.0
+    max_lateral_speed: 3.0
+    max_vertical_speed: 2.0
+    min_altitude: 2.0
+    max_altitude: 25.0

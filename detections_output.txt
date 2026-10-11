@@ -1,0 +1,432 @@
+header:
+  stamp:
+    sec: 80
+    nanosec: 524000000
+  frame_id: x500_vision_0/mono_cam/base_link/imager
+interface_version: 1
+detections:
+- header:
+    stamp:
+      sec: 80
+      nanosec: 524000000
+    frame_id: x500_vision_0/mono_cam/base_link/imager
+  interface_version: 1
+  source_id: camera
+  class_id: 0
+  class_name: tank
+  confidence: 0.3772444725036621
+  bbox_center_x: 0.7946809530258179
+  bbox_center_y: 0.4643804430961609
+  bbox_width: 0.21869273483753204
+  bbox_height: 0.09102999418973923
+  position_3d:
+    x: 0.0
+    y: 0.0
+    z: 0.0
+  has_position: false
+  frame_id: camera_color_optical_frame
+- header:
+    stamp:
+      sec: 80
+      nanosec: 524000000
+    frame_id: x500_vision_0/mono_cam/base_link/imager
+  interface_version: 1
+  source_id: camera
+  class_id: 0
+  class_name: tank
+  confidence: 0.3116331696510315
+  bbox_center_x: 0.5028878450393677
+  bbox_center_y: 0.47817543148994446
+  bbox_width: 0.06477747112512589
+  bbox_height: 0.054149117320775986
+  position_3d:
+    x: 0.0
+    y: 0.0
+    z: 0.0
+  has_position: false
+  frame_id: camera_color_optical_frame
+---
+header:
+  stamp:
+    sec: 80
+    nanosec: 556000000
+  frame_id: x500_vision_0/mono_cam/base_link/imager
+interface_version: 1
+detections:
+- header:
+    stamp:
+      sec: 80
+      nanosec: 556000000
+    frame_id: x500_vision_0/mono_cam/base_link/imager
+  interface_version: 1
+  source_id: camera
+  class_id: 0
+  class_name: tank
+  confidence: 0.3772444725036621
+  bbox_center_x: 0.7946809530258179
+  bbox_center_y: 0.4643804430961609
+  bbox_width: 0.21869273483753204
+  bbox_height: 0.09102999418973923
+  position_3d:
+    x: 0.0
+    y: 0.0
+    z: 0.0
+  has_position: false
+  frame_id: camera_color_optical_frame
+- header:
+    stamp:
+      sec: 80
+      nanosec: 556000000
+    frame_id: x500_vision_0/mono_cam/base_link/imager
+  interface_version: 1
+  source_id: camera
+  class_id: 0
+  class_name: tank
+  confidence: 0.3116331696510315
+  bbox_center_x: 0.5028878450393677
+  bbox_center_y: 0.47817543148994446
+  bbox_width: 0.06477747112512589
+  bbox_height: 0.054149117320775986
+  position_3d:
+    x: 0.0
+    y: 0.0
+    z: 0.0
+  has_position: false
+  frame_id: camera_color_optical_frame
+---
+header:
+  stamp:
+    sec: 80
+    nanosec: 656000000
+  frame_id: x500_vision_0/mono_cam/base_link/imager
+interface_version: 1
+detections:
+- header:
+    stamp:
+      sec: 80
+      nanosec: 656000000
+    frame_id: x500_vision_0/mono_cam/base_link/imager
+  interface_version: 1
+  source_id: camera
+  class_id: 0
+  class_name: tank
+  confidence: 0.3772444725036621
+  bbox_center_x: 0.7946809530258179
+  bbox_center_y: 0.4643804430961609
+  bbox_width: 0.21869273483753204
+  bbox_height: 0.09102999418973923
+  position_3d:
+    x: 0.0
+    y: 0.0
+    z: 0.0
+  has_position: false
+  frame_id: camera_color_optical_frame
+- header:
+    stamp:
+      sec: 80
+      nanosec: 656000000
+    frame_id: x500_vision_0/mono_cam/base_link/imager
+  interface_version: 1
+  source_id: camera
+  class_id: 0
+  class_name: tank
+  confidence: 0.3116331696510315
+  bbox_center_x: 0.5028878450393677
+  bbox_center_y: 0.47817543148994446
+  bbox_width: 0.06477747112512589
+  bbox_height: 0.054149117320775986
+  position_3d:
+    x: 0.0
+    y: 0.0
+    z: 0.0
+  has_position: false
+  frame_id: camera_color_optical_frame
+---
+header:
+  stamp:
+    sec: 80
+    nanosec: 688000000
+  frame_id: x500_vision_0/mono_cam/base_link/imager
+interface_version: 1
+detections:
+- header:
+    stamp:
+      sec: 80
+      nanosec: 688000000
+    frame_id: x500_vision_0/mono_cam/base_link/imager
+  interface_version: 1
+  source_id: camera
+  class_id: 0
+  class_name: tank
+  confidence: 0.3772444725036621
+  bbox_center_x: 0.7946809530258179
+  bbox_center_y: 0.4643804430961609
+  bbox_width: 0.21869273483753204
+  bbox_height: 0.09102999418973923
+  position_3d:
+    x: 0.0
+    y: 0.0
+    z: 0.0
+  has_position: false
+  frame_id: camera_color_optical_frame
+- header:
+    stamp:
+      sec: 80
+      nanosec: 688000000
+    frame_id: x500_vision_0/mono_cam/base_link/imager
+  interface_version: 1
+  source_id: camera
+  class_id: 0
+  class_name: tank
+  confidence: 0.3116331696510315
+  bbox_center_x: 0.5028878450393677
+  bbox_center_y: 0.47817543148994446
+  bbox_width: 0.06477747112512589
+  bbox_height: 0.054149117320775986
+  position_3d:
+    x: 0.0
+    y: 0.0
+    z: 0.0
+  has_position: false
+  frame_id: camera_color_optical_frame
+---
+header:
+  stamp:
+    sec: 80
+    nanosec: 820000000
+  frame_id: x500_vision_0/mono_cam/base_link/imager
+interface_version: 1
+detections:
+- header:
+    stamp:
+      sec: 80
+      nanosec: 820000000
+    frame_id: x500_vision_0/mono_cam/base_link/imager
+  interface_version: 1
+  source_id: camera
+  class_id: 0
+  class_name: tank
+  confidence: 0.3772444725036621
+  bbox_center_x: 0.7946809530258179
+  bbox_center_y: 0.4643804430961609
+  bbox_width: 0.21869273483753204
+  bbox_height: 0.09102999418973923
+  position_3d:
+    x: 0.0
+    y: 0.0
+    z: 0.0
+  has_position: false
+  frame_id: camera_color_optical_frame
+- header:
+    stamp:
+      sec: 80
+      nanosec: 820000000
+    frame_id: x500_vision_0/mono_cam/base_link/imager
+  interface_version: 1
+  source_id: camera
+  class_id: 0
+  class_name: tank
+  confidence: 0.3116331696510315
+  bbox_center_x: 0.5028878450393677
+  bbox_center_y: 0.47817543148994446
+  bbox_width: 0.06477747112512589
+  bbox_height: 0.054149117320775986
+  position_3d:
+    x: 0.0
+    y: 0.0
+    z: 0.0
+  has_position: false
+  frame_id: camera_color_optical_frame
+---
+header:
+  stamp:
+    sec: 80
+    nanosec: 852000000
+  frame_id: x500_vision_0/mono_cam/base_link/imager
+interface_version: 1
+detections:
+- header:
+    stamp:
+      sec: 80
+      nanosec: 852000000
+    frame_id: x500_vision_0/mono_cam/base_link/imager
+  interface_version: 1
+  source_id: camera
+  class_id: 0
+  class_name: tank
+  confidence: 0.3772444725036621
+  bbox_center_x: 0.7946809530258179
+  bbox_center_y: 0.4643804430961609
+  bbox_width: 0.21869273483753204
+  bbox_height: 0.09102999418973923
+  position_3d:
+    x: 0.0
+    y: 0.0
+    z: 0.0
+  has_position: false
+  frame_id: camera_color_optical_frame
+- header:
+    stamp:
+      sec: 80
+      nanosec: 852000000
+    frame_id: x500_vision_0/mono_cam/base_link/imager
+  interface_version: 1
+  source_id: camera
+  class_id: 0
+  class_name: tank
+  confidence: 0.3116331696510315
+  bbox_center_x: 0.5028878450393677
+  bbox_center_y: 0.47817543148994446
+  bbox_width: 0.06477747112512589
+  bbox_height: 0.054149117320775986
+  position_3d:
+    x: 0.0
+    y: 0.0
+    z: 0.0
+  has_position: false
+  frame_id: camera_color_optical_frame
+---
+header:
+  stamp:
+    sec: 80
+    nanosec: 984000000
+  frame_id: x500_vision_0/mono_cam/base_link/imager
+interface_version: 1
+detections:
+- header:
+    stamp:
+      sec: 80
+      nanosec: 984000000
+    frame_id: x500_vision_0/mono_cam/base_link/imager
+  interface_version: 1
+  source_id: camera
+  class_id: 0
+  class_name: tank
+  confidence: 0.3772444725036621
+  bbox_center_x: 0.7946809530258179
+  bbox_center_y: 0.4643804430961609
+  bbox_width: 0.21869273483753204
+  bbox_height: 0.09102999418973923
+  position_3d:
+    x: 0.0
+    y: 0.0
+    z: 0.0
+  has_position: false
+  frame_id: camera_color_optical_frame
+- header:
+    stamp:
+      sec: 80
+      nanosec: 984000000
+    frame_id: x500_vision_0/mono_cam/base_link/imager
+  interface_version: 1
+  source_id: camera
+  class_id: 0
+  class_name: tank
+  confidence: 0.3116331696510315
+  bbox_center_x: 0.5028878450393677
+  bbox_center_y: 0.47817543148994446
+  bbox_width: 0.06477747112512589
+  bbox_height: 0.054149117320775986
+  position_3d:
+    x: 0.0
+    y: 0.0
+    z: 0.0
+  has_position: false
+  frame_id: camera_color_optical_frame
+---
+header:
+  stamp:
+    sec: 80
+    nanosec: 984000000
+  frame_id: x500_vision_0/mono_cam/base_link/imager
+interface_version: 1
+detections:
+- header:
+    stamp:
+      sec: 80
+      nanosec: 984000000
+    frame_id: x500_vision_0/mono_cam/base_link/imager
+  interface_version: 1
+  source_id: camera
+  class_id: 0
+  class_name: tank
+  confidence: 0.3772444725036621
+  bbox_center_x: 0.7946809530258179
+  bbox_center_y: 0.4643804430961609
+  bbox_width: 0.21869273483753204
+  bbox_height: 0.09102999418973923
+  position_3d:
+    x: 0.0
+    y: 0.0
+    z: 0.0
+  has_position: false
+  frame_id: camera_color_optical_frame
+- header:
+    stamp:
+      sec: 80
+      nanosec: 984000000
+    frame_id: x500_vision_0/mono_cam/base_link/imager
+  interface_version: 1
+  source_id: camera
+  class_id: 0
+  class_name: tank
+  confidence: 0.3116331696510315
+  bbox_center_x: 0.5028878450393677
+  bbox_center_y: 0.47817543148994446
+  bbox_width: 0.06477747112512589
+  bbox_height: 0.054149117320775986
+  position_3d:
+    x: 0.0
+    y: 0.0
+    z: 0.0
+  has_position: false
+  frame_id: camera_color_optical_frame
+---
+header:
+  stamp:
+    sec: 81
+    nanosec: 116000000
+  frame_id: x500_vision_0/mono_cam/base_link/imager
+interface_version: 1
+detections:
+- header:
+    stamp:
+      sec: 81
+      nanosec: 116000000
+    frame_id: x500_vision_0/mono_cam/base_link/imager
+  interface_version: 1
+  source_id: camera
+  class_id: 0
+  class_name: tank
+  confidence: 0.3772444725036621
+  bbox_center_x: 0.7946809530258179
+  bbox_center_y: 0.4643804430961609
+  bbox_width: 0.21869273483753204
+  bbox_height: 0.09102999418973923
+  position_3d:
+    x: 0.0
+    y: 0.0
+    z: 0.0
+  has_position: false
+  frame_id: camera_color_optical_frame
+- header:
+    stamp:
+      sec: 81
+      nanosec: 116000000
+    frame_id: x500_vision_0/mono_cam/base_link/imager
+  interface_version: 1
+  source_id: camera
+  class_id: 0
+  class_name: tank
+  confidence: 0.3116331696510315
+  bbox_center_x: 0.5028878450393677
+  bbox_center_y: 0.47817543148994446
+  bbox_width: 0.06477747112512589
+  bbox_height: 0.054149117320775986
+  position_3d:
+    x: 0.0
+    y: 0.0
+    z: 0.0
+  has_position: false
+  frame_id: camera_color_optical_frame
+---

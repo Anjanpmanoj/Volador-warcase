@@ -1,0 +1,33 @@
+tracker_node:
+  ros__parameters:
+    use_sim_time: true
+    image_topic: "/camera/image"
+    tracker_type: "ByteTrack"
+
+    # Track lifecycle
+    max_track_age: 15.0               # Extended — survive aggressive UAV maneuvers
+    operator_loss_timeout: 15.0       # Extended — hold selected target longer
+    min_confirmed_frames: 5           # Require more hits before promoting to CONFIRMED (stability)
+    velocity_window: 5
+    new_track_confidence_threshold: 0.35
+    duplicate_iou_threshold: 0.85
+    max_history_size: 20
+
+    # Association
+    association_threshold: 0.5
+    world_gate_m: 5.0                 # Tighter 3-D gate (was 8.0) — fewer wrong matches
+
+    # Kalman Filter — 3-D world-space tracker
+    # Lower sigma_q  → trust the constant-velocity model more
+    # Higher sigma_r → trust noisy ground-projected detections less
+    kalman_process_noise_std: 1.2
+    kalman_measurement_noise_std: 0.1
+
+    # Suppress tiny Kalman velocity estimates caused by detection noise
+
+    # Bounding-box EWMA smoothing (alpha 0→1: 0=frozen, 1=raw detection)
+    # Lower value = smoother bbox rendering, less visual chatter
+    bbox_smoothing_alpha: 0.2         # was implicit 0.5 default
+
+    # Debug
+    debug_association: false

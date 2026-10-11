@@ -1,0 +1,7 @@
+search_node:
+  ros__parameters:
+    use_sim_time: true
+    search_timeout: 15.0         # Seconds to search before aborting
+    search_radius: 20.0          # Maximum radius of search pattern in meters
+    prediction_horizon: 2.0      # Future prediction time in seconds for target trajectory estimation
+    pattern_type: "spiral"       # Pattern: spiral, circular, or square

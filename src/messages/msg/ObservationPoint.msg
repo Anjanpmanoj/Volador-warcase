@@ -1,0 +1,15 @@
+std_msgs/Header header
+uint32 interface_version
+
+uint32 target_id
+geometry_msgs/Point target_position
+geometry_msgs/Vector3 target_velocity
+
+geometry_msgs/Point desired_observation_position
+float32 desired_standoff_distance
+float32 desired_bearing_rad
+float32 desired_view_angle_deg
+float32 side_offset_angle_deg
+
+bool overflight_prevented
+float32 horizontal_distance_to_target

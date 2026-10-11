@@ -1,0 +1,8 @@
+Launching asset import ...           OK
+Validating postprocessing flags ...  OK
+0 %
+50 %
+Importing file ...                   OK 
+   import took approx. 0.04616 seconds
+
+assimp dump: Wrote output dump /home/adhithyan/PX4-Autopilot/Tools/simulation/gz/models/m1a1_abrams/meshes/m1a1_abrams.assxml
